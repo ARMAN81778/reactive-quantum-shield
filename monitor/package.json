@@ -1,0 +1,12 @@
+{
+  "name": "reactive-quantum-shield-monitor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node live-monitor.mjs",
+    "test": "node --test alert-classification.test.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5"
+  }
+}
