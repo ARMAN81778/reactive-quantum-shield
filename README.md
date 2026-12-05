@@ -394,3 +394,12 @@ remappings.txt
 Reactive Quantum Shield unifies fast event processing, precise fixed-point arithmetic, robust source-state management, authenticated cross-chain callbacks, real NFT liquidity operations, real router-based hedging, and production-style monitoring in one coherent architecture.
 
 Its strongest property is composability: every layer has a focused responsibility, every critical state transition is observable, and every destination action is independently authenticated, bounded, and testable.
+Step | Network | Action | Contract | Transaction |
+|---|---|---|---|---|
+| ConfigureReactive | Reactive Lasna | .setVault(address) | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0xa840383a...](https://lasna.reactscan.net/tx/0xa840383ad421d6c9034687acf55466285562e73b4d4acb10b66ea38029eae81d) |
+| ConfigureReactive | Reactive Lasna | .setHedgeVault(address) | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0x2cfe6b2f...](https://lasna.reactscan.net/tx/0x2cfe6b2f640008318638b370810f612097d67e3a95fc1abddc9b7bc463907db6) |
+| DeployBaseHedge | Base Sepolia | Deploy UniswapV3SpotHedgeAdapter | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0x72fb26a5...](https://sepolia.basescan.org/tx/0x72fb26a52e58ffe32ca32f20c88fe55ad042cf5f1ccefcc13b8042614905e400) |
+| DeployBaseHedge | Base Sepolia | Deploy BaseDeltaHedgeVault | `0xdf361e82a343ed29f5b89ea936a20a2770b1e8aa` | [0xf31ff5a0...](https://sepolia.basescan.org/tx/0xf31ff5a08236341995a19724ced37f326e94eda79cb5fc523ff30d3591c1eacd) |
+| DeployBaseHedge | Base Sepolia | UniswapV3SpotHedgeAdapter.setController(address) | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0x50b2169e...](https://sepolia.basescan.org/tx/0x50b2169e28bbcac97f4545f6f022d3c169b4afb3b3ecfba183ed1e409922af70) |
+| DeployReactive | Reactive Lasna | Deploy QuantumShieldReactive | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0x5a825c09...](https://lasna.reactscan.net/tx/0x5a825c095c57cf02055723ba4b475bbd1388f0d59b3adc01f1cbfaff9750e786) |
+| DeployUnichainVault | Unichain Sepolia | Deploy RealUnichainLiquidityVault | `0x874a26f4166a54846305bcafddb6a266e05dc480` | [0x0451a778...](https://sepolia.uniscan.xyz/tx/0x0451a7784649ea0cc2906e756ffa8ac897385bfa56973d83d06435a7fa6a2e2f) |
